@@ -13,12 +13,44 @@ function pngDimensions(buf) {
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
 }
 
-test('required SEO, GEO, AEO and social asset files exist', () => {
+const LEGAL_PAGES = [
+  ['legal.html', '/legal'],
+  ['privacy-policy.html', '/privacy-policy'],
+  ['terms.html', '/terms'],
+  ['refund-policy.html', '/refund-policy'],
+  ['shipping-policy.html', '/shipping-policy'],
+  ['cookie-policy.html', '/cookie-policy'],
+  ['acceptable-use.html', '/acceptable-use'],
+  ['security.html', '/security'],
+  ['contact.html', '/contact'],
+];
+
+const FORBIDDEN_DUMMY_PATTERNS = [
+  /U72900/i,
+  /27AABCS/i,
+  /07AABCA1234/i,
+  /Vikramaditya/i,
+  /Vashi Infotech/i,
+  /98200\s*54321/,
+  /98230\s*11928/,
+  /1800-266-9988/,
+  /salesarmy\.saas/i,
+  /salesarmy@icici/i,
+  /agarwaltraders@upi/i,
+  /\bSQLite\b/i,
+  /rugged van/i,
+  /agency code/i,
+  /lorem ipsum/i,
+  /\bTODO\b/,
+];
+
+test('required SEO, GEO, AEO, social asset, and legal pages exist', () => {
   for (const rel of [
     'index.html', 'styles.css', 'robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt',
     'site.webmanifest', '404.html', 'favicon.ico', '_headers', '.assetsignore', 'wrangler.jsonc',
     'assets/og-image.png', 'assets/logo-square.png', 'assets/apple-touch-icon.png',
     'assets/icon-192.png', 'assets/icon-512.png', 'assets/favicon-32.png', 'assets/logo.svg',
+    ...LEGAL_PAGES.map(([file]) => file),
   ]) {
     assert.equal(fs.existsSync(path.join(root, rel)), true, `missing ${rel}`);
   }
@@ -39,6 +71,46 @@ test('wrangler.jsonc uses 404-page handling and .assetsignore excludes test file
   const ignore = read('.assetsignore').split(/\r?\n/).map(s => s.trim());
   assert.ok(ignore.includes('test'));
   assert.ok(ignore.includes('wrangler.jsonc'));
+});
+
+test('no website page or AI feed contains dummy, placeholder, or contradictory data', () => {
+  const files = ['index.html', '404.html', 'llms.txt', 'llms-full.txt', ...LEGAL_PAGES.map(([f]) => f)];
+  for (const rel of files) {
+    const content = read(rel);
+    for (const pattern of FORBIDDEN_DUMMY_PATTERNS) {
+      assert.doesNotMatch(content, pattern, `${rel} matched forbidden pattern ${pattern}`);
+    }
+  }
+  const home = read('index.html');
+  assert.doesNotMatch(home, /<li><svg class="ic"><use href="#i-check"\/><\/svg>1 user<\/li>/);
+  assert.match(home, /Up to 2 users/);
+});
+
+test('all legal pages have canonical, OG, Twitter, valid JSON-LD, and working internal links', () => {
+  const validRoutes = new Set(['/', '/#how', '/#features', '/#app', '/#roles', '/#pricing', '/#about', '/#faq', '/#contact', ...LEGAL_PAGES.map(([, u]) => u)]);
+  for (const [file, route] of LEGAL_PAGES) {
+    const html = read(file);
+    assert.match(html, /<html lang="en-IN">/);
+    assert.match(html, /<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">/);
+    assert.match(html, new RegExp(`<link rel="canonical" href="https://salesarmy\\.in${route}">`));
+    assert.match(html, /<meta property="og:image" content="https:\/\/salesarmy\.in\/assets\/og-image\.png">/);
+    assert.match(html, /<meta name="twitter:card" content="summary_large_image">/);
+    assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${file} has exactly one H1`);
+
+    const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    assert.ok(match, `${file} has JSON-LD`);
+    const doc = JSON.parse(match[1]);
+    assert.ok(Array.isArray(doc['@graph']) && doc['@graph'].length >= 2);
+    assert.ok(doc['@graph'].some(n => n['@type'] === 'BreadcrumbList'));
+
+    for (const hrefMatch of html.matchAll(/href="(\/[^"]*)"/g)) {
+      const target = hrefMatch[1];
+      assert.ok(
+        validRoutes.has(target) || fs.existsSync(path.join(root, target.replace(/^\//, ''))),
+        `${file} links to valid internal target: ${target}`
+      );
+    }
+  }
 });
 
 test('index.html has complete SEO, Open Graph, Twitter, hreflang, and manifest tags', () => {
@@ -101,6 +173,9 @@ test('robots.txt, sitemap.xml, llms.txt, llms-full.txt and site.webmanifest are 
   const sitemap = read('sitemap.xml');
   assert.match(sitemap, /<loc>https:\/\/salesarmy\.in\/<\/loc>/);
   assert.match(sitemap, /<image:loc>https:\/\/salesarmy\.in\/assets\/og-image\.png<\/image:loc>/);
+  for (const [, route] of LEGAL_PAGES) {
+    assert.match(sitemap, new RegExp(`<loc>https://salesarmy\\.in${route}</loc>`), `sitemap includes ${route}`);
+  }
 
   const llms = read('llms.txt');
   const llmsFull = read('llms-full.txt');
@@ -110,7 +185,8 @@ test('robots.txt, sitemap.xml, llms.txt, llms-full.txt and site.webmanifest are 
     assert.match(text, /₹899/);
     assert.match(text, /\+91 97169 80633/);
     assert.match(text, /hello@salesarmy\.in/);
-    assert.match(text, /https:\/\/cms\.salesarmy\.in\/legal/);
+    assert.match(text, /https:\/\/salesarmy\.in\/privacy-policy/);
+    assert.match(text, /https:\/\/salesarmy\.in\/terms/);
   }
 
   const manifest = JSON.parse(read('site.webmanifest'));

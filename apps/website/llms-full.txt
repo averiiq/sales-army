@@ -4,7 +4,7 @@
 
 Canonical URL: https://salesarmy.in/  
 Summary File: https://salesarmy.in/llms.txt  
-Legal & Compliance Center: https://cms.salesarmy.in/legal  
+Legal Center: https://salesarmy.in/legal  
 Contact: +91 97169 80633 | hello@salesarmy.in  
 
 ---
@@ -66,7 +66,7 @@ SalesArmy works in low-network and zero-network rural or interior retail cluster
 
 ## 7. Team Roles & Screen Access Matrix
 
-Each staff member joins with an agency code and sees only the screens permitted for their role (with 10 individual permissions toggleable per user):
+Each staff member is created from the owner app with their role and login credentials, and sees only the screens permitted for that role (with 10 individual permissions toggleable per user):
 
 | Role | Home | Parties | Bill | Orders | Collection |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Every new agency begins with a **14-day free trial**.
 
 ### Startup — ₹399/month (or ₹319/month billed yearly at ₹3,828/year)
 - Best for an owner billing on their own
-- 1 user
+- Up to 2 users
 - Up to 50 products and 200 shops
 - GST tax invoices and kaccha estimate bills
 - 58mm thermal printing
@@ -107,7 +107,7 @@ Every new agency begins with a **14-day free trial**.
 - Dedicated account manager
 
 ### Optional POS Thermal Hardware
-Distributors can bundle a 58mm, 80mm, or rugged van Bluetooth thermal printer during subscription checkout for courier delivery across India.
+Distributors can bundle a 58mm or 80mm Bluetooth thermal printer during subscription checkout for courier delivery across India.
 
 ### After Trial or Plan Expiry
 Nothing is deleted. Expired agencies remain in read-only mode: owners can still sign in, view all historical records and reports, and collect pending dues. Creating new orders, bills, or entries resumes immediately upon renewal.
@@ -135,7 +135,21 @@ Yes. SalesArmy generates a UPI QR code with the exact collection amount pre-fill
 Your data is never deleted. You can still sign in, view all records and reports, and collect pending dues. Creating new orders, bills, and entries unlocks immediately once you renew.
 
 **Can my staff see my accounts?**  
-Only if you grant permission. Each team member receives a role (such as Salesman, Accountant, Store manager, or Delivery) and you can toggle up to 10 individual permissions per person.
+Only if you grant permission. Each team member receives a role (Owner, Salesman, Accountant, Store manager, or Delivery) and you can toggle up to 10 individual permissions per person.
 
-**Can I move from my current register or billing software?**  
+**Can I move from my current register or software?**  
 Yes. Add your products, retail shops, and opening customer dues to begin billing the same day, or contact the SalesArmy onboarding team at +91 97169 80633 for catalog setup assistance.
+
+---
+
+## 10. Official Legal & Compliance Pages
+
+- Legal Center: https://salesarmy.in/legal
+- Privacy Policy (DPDPA 2023): https://salesarmy.in/privacy-policy
+- Terms & Conditions: https://salesarmy.in/terms
+- Refund & Cancellation Policy: https://salesarmy.in/refund-policy
+- Shipping & Hardware Delivery Policy: https://salesarmy.in/shipping-policy
+- Cookie & Local Storage Policy: https://salesarmy.in/cookie-policy
+- Acceptable Use Policy: https://salesarmy.in/acceptable-use
+- Data Security & Compliance: https://salesarmy.in/security
+- Contact & Grievance Redressal: https://salesarmy.in/contact

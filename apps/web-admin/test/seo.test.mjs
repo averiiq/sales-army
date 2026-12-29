@@ -29,14 +29,22 @@ test('web-admin serves robots.txt and sitemap.xml while keeping private routes n
   assert.match(sitemap, /<loc>https:\/\/cms\.salesarmy\.in\/legal<\/loc>/);
 });
 
-test('web-admin index.html blocks indexing while legal.html carries canonical SEO and schema', () => {
+test('web-admin index.html blocks indexing while legal.html carries canonical SEO and schema without dummy data', () => {
   const adminHtml = readAdmin('index.html');
   assert.match(adminHtml, /<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">/);
+  for (const pattern of [/98230\s*11928/, /support@salesarmy\.saas/i, /27AABCS1429B1Z1/i, /salesarmy@icici/i]) {
+    assert.doesNotMatch(adminHtml, pattern, `web-admin index.html cleared dummy value ${pattern}`);
+  }
 
   const legalHtml = readAdmin('legal.html');
   assert.match(legalHtml, /<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">/);
   assert.match(legalHtml, /<link rel="canonical" href="https:\/\/cms\.salesarmy\.in\/legal">/);
   assert.match(legalHtml, /<meta property="og:url" content="https:\/\/cms\.salesarmy\.in\/legal">/);
+  for (const pattern of [/U72900/i, /27AABCS/i, /Vikramaditya/i, /Vashi Infotech/i, /98200\s*54321/, /1800-266-9988/, /salesarmy\.saas/i, /SQLite/i]) {
+    assert.doesNotMatch(legalHtml, pattern, `web-admin legal.html cleared dummy data ${pattern}`);
+  }
+  assert.match(legalHtml, /\+91 97169 80633/);
+  assert.match(legalHtml, /hello@salesarmy\.in/);
   const match = legalHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   assert.ok(match, 'legal.html JSON-LD present');
   const parsed = JSON.parse(match[1]);
