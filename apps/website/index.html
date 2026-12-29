@@ -1,22 +1,381 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SalesArmy · Orders, bills and khata for FMCG distributors</title>
-  <meta name="description" content="SalesArmy puts your salesmen, delivery vans and accounts on one app. Take orders at the shop, print a GST or kaccha bill on a Bluetooth printer, and know every shop's dues by evening.">
+  <title>SalesArmy — Field Sales, GST &amp; Kaccha Bills, Khata App</title>
+  <meta name="description" content="SalesArmy puts your FMCG salesmen, delivery vans, and accounts on one offline app. Take shop orders, print GST or kaccha thermal bills, and track khata dues.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="SalesArmy">
+  <meta name="application-name" content="SalesArmy">
+  <meta name="keywords" content="FMCG distribution software, field sales automation India, GST billing app, kaccha bill app, Bluetooth thermal printer billing, 58mm 80mm POS app, distributor khata ledger, van sales app, kirana order taking software">
+  <meta name="geo.region" content="IN">
+  <meta name="geo.placename" content="India">
   <meta name="theme-color" content="#0B1736">
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+
+  <!-- Icons & Web App Manifest -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Canonical, Language & AI Discovery Links -->
   <link rel="canonical" href="https://salesarmy.in/">
+  <link rel="alternate" hreflang="en-IN" href="https://salesarmy.in/">
+  <link rel="alternate" hreflang="x-default" href="https://salesarmy.in/">
+  <link rel="alternate" type="text/markdown" title="SalesArmy AI &amp; LLM Summary" href="https://salesarmy.in/llms.txt">
+
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SalesArmy">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://salesarmy.in/">
-  <meta property="og:title" content="SalesArmy · Orders, bills and khata for FMCG distributors">
-  <meta property="og:description" content="Take orders at the shop, print a GST or kaccha bill on a Bluetooth printer, and know every shop's dues by evening.">
-  <meta property="og:image" content="https://salesarmy.in/assets/logo.svg">
+  <meta property="og:title" content="SalesArmy — Orders, GST &amp; Kaccha Bills, and Khata for FMCG Distributors">
+  <meta property="og:description" content="Take orders at the shop counter, print a GST or kaccha bill on a 58mm/80mm Bluetooth printer, collect via UPI QR, and track every shop's khata offline.">
+  <meta property="og:image" content="https://salesarmy.in/assets/og-image.png">
+  <meta property="og:image:secure_url" content="https://salesarmy.in/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SalesArmy FMCG app showing a shop order, printed kaccha bill, and Rs 399 starting plan">
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SalesArmy — Orders, GST &amp; Kaccha Bills, and Khata for FMCG Distributors">
+  <meta name="twitter:description" content="Field sales, GST &amp; kaccha thermal printing, UPI QR collections, and double-entry khata on one offline-ready app for Indian distributors.">
+  <meta name="twitter:image" content="https://salesarmy.in/assets/og-image.png">
+  <meta name="twitter:image:alt" content="SalesArmy FMCG distributor mobile billing and khata platform preview">
+
+  <!-- Fonts & Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data Graph (SEO, AEO, GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://salesarmy.in/#organization",
+        "name": "SalesArmy",
+        "url": "https://salesarmy.in/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://salesarmy.in/assets/logo-square.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "hello@salesarmy.in",
+        "telephone": "+91-97169-80633",
+        "areaServed": {
+          "@type": "Country",
+          "name": "India"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+91-97169-80633",
+            "email": "hello@salesarmy.in",
+            "contactType": "sales and customer support",
+            "areaServed": "IN",
+            "availableLanguage": ["en", "hi"]
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://salesarmy.in/#website",
+        "url": "https://salesarmy.in/",
+        "name": "SalesArmy",
+        "description": "Field sales automation, GST and kaccha billing, Bluetooth thermal printing, and double-entry khata software for Indian FMCG distributors.",
+        "inLanguage": "en-IN",
+        "publisher": {
+          "@id": "https://salesarmy.in/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://salesarmy.in/#webpage",
+        "url": "https://salesarmy.in/",
+        "name": "SalesArmy — Field Sales, GST & Kaccha Bills, Khata App",
+        "description": "SalesArmy puts your FMCG salesmen, delivery vans, and accounts on one offline app. Take shop orders, print GST or kaccha thermal bills, and track khata dues.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://salesarmy.in/#website"
+        },
+        "about": {
+          "@id": "https://salesarmy.in/#software"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://salesarmy.in/assets/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            ".hero-copy h1",
+            ".hero-copy .lede",
+            "#how .section-head",
+            "#faq summary",
+            "#faq details p"
+          ]
+        },
+        "significantLink": [
+          "https://salesarmy.in/llms.txt",
+          "https://salesarmy.in/llms-full.txt",
+          "https://cms.salesarmy.in/legal"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://salesarmy.in/#software",
+        "name": "SalesArmy",
+        "url": "https://salesarmy.in/",
+        "image": "https://salesarmy.in/assets/og-image.png",
+        "screenshot": "https://salesarmy.in/assets/og-image.png",
+        "description": "B2B FMCG distribution, beat order taking, GST and kaccha Bluetooth thermal billing, UPI QR collections, inventory management, and double-entry khata ledger application.",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "FMCG Distribution, Field Sales Automation, GST Billing and Khata Ledger",
+        "operatingSystem": "Android, iOS, Web",
+        "inLanguage": "en-IN",
+        "publisher": {
+          "@id": "https://salesarmy.in/#organization"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "FMCG distributors, wholesale agencies, super-stockists, and van sales teams in India"
+        },
+        "featureList": [
+          "Beat planning and field order taking with wholesale, retail, and MRP pricing tiers",
+          "Pakka GST tax invoicing (CGST, SGST, IGST) and non-taxable kaccha estimate bills",
+          "58mm and 80mm ESC/POS Bluetooth thermal printer support and A4 PDF / WhatsApp sharing",
+          "Double-entry khata ledger with 0-30, 31-60, and 60+ day dues aging",
+          "Cash, pre-filled dynamic UPI QR, and online payment collection",
+          "Offline-first local mutation queue with automatic idempotent cloud sync",
+          "Counter sales returns with automatic stock restock and dues adjustment",
+          "Role-based access control for Owner, Salesman, Accountant, Store manager, and Delivery roles"
+        ],
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "319",
+          "highPrice": "899",
+          "offerCount": 6,
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Startup Plan (Monthly)",
+              "description": "14-day free trial, then ₹399/month (excl. 18% GST). Includes 1 user, up to 50 products, 200 shops, GST and kaccha bills, 58mm thermal printing, and cloud sync.",
+              "price": "399",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://salesarmy.in/#pricing",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "399",
+                "priceCurrency": "INR",
+                "unitCode": "MON",
+                "valueAddedTaxIncluded": false
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Startup Plan (Yearly)",
+              "description": "₹3,828 billed yearly (₹319/month equivalent, excl. 18% GST) after a 14-day free trial.",
+              "price": "3828",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://salesarmy.in/#pricing",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "3828",
+                "priceCurrency": "INR",
+                "unitCode": "ANN",
+                "valueAddedTaxIncluded": false
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Grow Plan (Monthly)",
+              "description": "14-day free trial, then ₹599/month (excl. 18% GST). Includes up to 5 staff, 200 products, 1,000 shops, pre-filled UPI QR, and van stock.",
+              "price": "599",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://salesarmy.in/#pricing",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "599",
+                "priceCurrency": "INR",
+                "unitCode": "MON",
+                "valueAddedTaxIncluded": false
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Grow Plan (Yearly)",
+              "description": "₹5,748 billed yearly (₹479/month equivalent, excl. 18% GST) after a 14-day free trial.",
+              "price": "5748",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://salesarmy.in/#pricing",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "5748",
+                "priceCurrency": "INR",
+                "unitCode": "ANN",
+                "valueAddedTaxIncluded": false
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Enterprise Plan (Monthly)",
+              "description": "14-day free trial, then ₹899/month (excl. 18% GST). Includes up to 50 staff, unlimited products, 10,000 shops, multiple vans, custom tax slabs, and a dedicated account manager.",
+              "price": "899",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://salesarmy.in/#pricing",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "899",
+                "priceCurrency": "INR",
+                "unitCode": "MON",
+                "valueAddedTaxIncluded": false
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Enterprise Plan (Yearly)",
+              "description": "₹8,628 billed yearly (₹719/month equivalent, excl. 18% GST) after a 14-day free trial.",
+              "price": "8628",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://salesarmy.in/#pricing",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "8628",
+                "priceCurrency": "INR",
+                "unitCode": "ANN",
+                "valueAddedTaxIncluded": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://salesarmy.in/#howto",
+        "name": "How an FMCG distributor runs a daily beat on SalesArmy",
+        "description": "End-to-end daily workflow for field salesmen and agency owners from morning beat planning to evening cash and khata reconciliation.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Plan the beat",
+            "text": "Today's shops, visits and reminders are waiting on the salesman's phone, with each shop's location and dues.",
+            "url": "https://salesarmy.in/#how"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Take the order",
+            "text": "Search the catalogue, tap quantities and see wholesale, retail and MRP for every item. No order books, no copying later.",
+            "url": "https://salesarmy.in/#how"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Print the bill",
+            "text": "A GST invoice or a kaccha estimate prints on a Bluetooth printer at the counter, or goes to the shop owner on WhatsApp.",
+            "url": "https://salesarmy.in/#how"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Close the day",
+            "text": "Cash, UPI and dues are already in the khata. You see the day's sales, collections and cash in hand on your home screen.",
+            "url": "https://salesarmy.in/#how"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://salesarmy.in/#faq-schema",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does SalesArmy cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SalesArmy starts at ₹399/month (or ₹319/month billed yearly at ₹3,828/year) for Startup, ₹599/month for Grow, and ₹899/month for Enterprise, excluding 18% GST. Every new agency starts with a 14-day free trial."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work where there is no network?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Orders, bills and payments are saved on the phone first and sync on their own when the network returns. Each entry is sent once, so nothing is counted twice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which printers can I use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Any 58mm (2 inch) or 80mm (3 inch) Bluetooth thermal printer that supports ESC/POS, which covers most printers sold for billing. You can also buy one with your plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I give a bill without GST?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can print a kaccha estimate with no tax, or a full GST tax invoice (CGST, SGST, or IGST), for any order. Both go into the shop's khata the same way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I collect UPI payments and track customer khata dues?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can generate a UPI QR code with the collection amount already filled in, or record cash and online payments. Every payment updates the double-entry khata ledger with 0-30, 31-60, and 60+ day aging."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when my trial or plan ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing is deleted. You can still sign in, see all your data and reports, and collect dues. Creating new orders, bills and other entries starts again as soon as you renew."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can my staff see my accounts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only if you allow it. Each person gets a role (Owner, Salesman, Accountant, Store manager, or Delivery), and you can switch every permission on or off, from billing and collections to staff and settings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I move from my current register or software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Add your products, shops and opening dues and you can start billing the same day. Talk to us on +91 97169 80633 if you want help importing a large catalogue."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -51,7 +410,7 @@
 <header class="site-header">
   <div class="wrap header-row">
     <a href="#top" class="brand" aria-label="SalesArmy home">
-      <span class="logo-tile"><img src="assets/logo.svg" alt=""></span>
+      <span class="logo-tile"><img src="assets/logo.svg" alt="" width="36" height="36"></span>
       <span>SalesArmy</span>
     </a>
     <nav class="nav-links" aria-label="Main">
@@ -176,10 +535,10 @@
 </section>
 
 <!-- ============ HOW IT WORKS ============ -->
-<section id="how" class="section">
+<section id="how" class="section" aria-labelledby="h-how">
   <div class="wrap">
     <div class="section-head reveal">
-      <h2>One day on the beat, start to finish</h2>
+      <h2 id="h-how">One day on the beat, start to finish</h2>
       <p>Your salesman's whole route runs on one phone. Every order, bill and rupee collected reaches your books the moment it happens, or as soon as the network comes back.</p>
     </div>
     <ol class="route reveal">
@@ -208,10 +567,10 @@
 </section>
 
 <!-- ============ FEATURES: BILLING ============ -->
-<section id="features" class="section section-alt">
+<section id="features" class="section section-alt" aria-labelledby="h-features">
   <div class="wrap split">
     <div class="split-copy reveal">
-      <h2>Pakka or kaccha. Both bills, done right</h2>
+      <h2 id="h-features">Pakka or kaccha. Both bills, done right</h2>
       <p>Give a full GST tax invoice when the shop needs one, or a quick estimate when it doesn't. SalesArmy works out CGST and SGST for local sales, IGST for interstate, and writes the amount in words for you.</p>
       <ul class="ticks">
         <li><svg class="ic"><use href="#i-check"/></svg>Prints on 58mm and 80mm Bluetooth thermal printers, or as an A4 PDF</li>
@@ -258,10 +617,10 @@
 </section>
 
 <!-- ============ FEATURES: KHATA ============ -->
-<section class="section">
+<section class="section" aria-labelledby="h-khata">
   <div class="wrap split split-rev">
     <div class="split-copy reveal">
-      <h2>A khata that always adds up</h2>
+      <h2 id="h-khata">A khata that always adds up</h2>
       <p>Every bill, payment and return goes into a proper double-entry ledger, so a shop's balance is never a guess. See who owes what, for how long, and send a statement before the salesman reaches the counter.</p>
       <ul class="ticks">
         <li><svg class="ic"><use href="#i-check"/></svg>Collect in cash, by UPI QR with the amount filled in, or online</li>
@@ -293,10 +652,10 @@
 </section>
 
 <!-- ============ EVERYTHING ELSE ============ -->
-<section class="section section-alt">
+<section class="section section-alt" aria-labelledby="h-more">
   <div class="wrap">
     <div class="section-head reveal">
-      <h2>Everything else your agency runs on</h2>
+      <h2 id="h-more">Everything else your agency runs on</h2>
       <p>The work around the bill, in the same app, with the same numbers.</p>
     </div>
     <div class="feature-grid reveal">
@@ -311,10 +670,10 @@
 </section>
 
 <!-- ============ INSIDE THE APP ============ -->
-<section id="app" class="section screens-section">
+<section id="app" class="section screens-section" aria-labelledby="h-app">
   <div class="wrap">
     <div class="section-head section-head-center reveal">
-      <h2>Your whole business, in your pocket</h2>
+      <h2 id="h-app">Your whole business, in your pocket</h2>
       <p>Open the app in the morning and see the cash in hand, the day's sales and who owes you. Everything else is two taps away.</p>
     </div>
     <div class="screens">
@@ -397,10 +756,10 @@
 </section>
 
 <!-- ============ ROLES ============ -->
-<section id="roles" class="section">
+<section id="roles" class="section" aria-labelledby="h-roles">
   <div class="wrap split">
     <div class="split-copy reveal">
-      <h2>Each person sees only their part</h2>
+      <h2 id="h-roles">Each person sees only their part</h2>
       <p>Your salesman doesn't need your accounts, and your delivery boy doesn't need the price list. Give each person a role and switch individual permissions on or off.</p>
       <ul class="ticks">
         <li><svg class="ic"><use href="#i-check"/></svg>Ten permissions per person, from billing to staff</li>
@@ -426,10 +785,10 @@
 </section>
 
 <!-- ============ PRICING ============ -->
-<section id="pricing" class="section section-alt">
+<section id="pricing" class="section section-alt" aria-labelledby="h-pricing">
   <div class="wrap">
     <div class="section-head reveal">
-      <h2>Simple plans, priced per agency</h2>
+      <h2 id="h-pricing">Simple plans, priced per agency</h2>
       <p>Every new agency starts with a 14-day free trial. Prices exclude 18% GST.</p>
     </div>
     <input type="radio" name="billing" id="bill-m" class="bill-radio" checked>
@@ -493,10 +852,10 @@
 </section>
 
 <!-- ============ ABOUT ============ -->
-<section id="about" class="section">
+<section id="about" class="section" aria-labelledby="h-about">
   <div class="wrap about">
     <div class="about-copy reveal">
-      <h2>Built for the distributor who still keeps a khata</h2>
+      <h2 id="h-about">Built for the distributor who still keeps a khata</h2>
       <p>Most distribution in India still runs on a godown, a few vans, a team of salesmen and a register full of dues. The software made for it is usually either too simple to trust with your books or too complicated for your salesmen to use.</p>
       <p>SalesArmy takes the work that happens at the shop counter, the order, the bill and the payment, and puts it on one phone that a salesman learns in a morning. Behind that sits an accounting system that keeps your stock, dues and cash exact.</p>
     </div>
@@ -518,13 +877,17 @@
 </section>
 
 <!-- ============ FAQ ============ -->
-<section id="faq" class="section section-alt">
+<section id="faq" class="section section-alt" aria-labelledby="h-faq">
   <div class="wrap faq-wrap">
     <div class="section-head section-head-left">
-      <h2>Questions distributors ask us</h2>
+      <h2 id="h-faq">Questions distributors ask us</h2>
       <p>Can't find yours? <a href="#contact">Talk to us</a></p>
     </div>
     <div class="faq reveal">
+      <details>
+        <summary>How much does SalesArmy cost?</summary>
+        <p>SalesArmy starts at ₹399/month (or ₹319/month billed yearly at ₹3,828/year) for Startup, ₹599/month for Grow, and ₹899/month for Enterprise, excluding 18% GST. Every new agency starts with a 14-day free trial.</p>
+      </details>
       <details>
         <summary>Does it work where there is no network?</summary>
         <p>Yes. Orders, bills and payments are saved on the phone first and sync on their own when the network returns. Each entry is sent once, so nothing is counted twice.</p>
@@ -535,7 +898,11 @@
       </details>
       <details>
         <summary>Can I give a bill without GST?</summary>
-        <p>Yes. You can print a kaccha estimate with no tax, or a full GST tax invoice, for any order. Both go into the shop's khata the same way.</p>
+        <p>Yes. You can print a kaccha estimate with no tax, or a full GST tax invoice (CGST, SGST, or IGST), for any order. Both go into the shop's khata the same way.</p>
+      </details>
+      <details>
+        <summary>Can I collect UPI payments and track customer khata dues?</summary>
+        <p>Yes. You can generate a UPI QR code with the collection amount already filled in, or record cash and online payments. Every payment updates the double-entry khata ledger with 0-30, 31-60, and 60+ day aging.</p>
       </details>
       <details>
         <summary>What happens when my trial or plan ends?</summary>
@@ -543,21 +910,21 @@
       </details>
       <details>
         <summary>Can my staff see my accounts?</summary>
-        <p>Only if you allow it. Each person gets a role, and you can switch every permission on or off, from billing and collections to staff and settings.</p>
+        <p>Only if you allow it. Each person gets a role (Owner, Salesman, Accountant, Store manager, or Delivery), and you can switch every permission on or off, from billing and collections to staff and settings.</p>
       </details>
       <details>
         <summary>Can I move from my current register or software?</summary>
-        <p>Yes. Add your products, shops and opening dues and you can start billing the same day. Talk to us if you want help with a large catalogue.</p>
+        <p>Yes. Add your products, shops and opening dues and you can start billing the same day. Talk to us on +91 97169 80633 if you want help importing a large catalogue.</p>
       </details>
     </div>
   </div>
 </section>
 
 <!-- ============ CTA / CONTACT ============ -->
-<section id="contact" class="cta">
+<section id="contact" class="cta" aria-labelledby="h-contact">
   <div class="wrap cta-grid">
     <div>
-      <h2>Put your next beat on SalesArmy</h2>
+      <h2 id="h-contact">Put your next beat on SalesArmy</h2>
       <p>Start a 14-day free trial, or talk to us and we'll set it up with your products and shops.</p>
       <div class="hero-actions">
         <a href="https://wa.me/919716980633?text=Hi%2C%20I%20want%20to%20start%20the%20SalesArmy%20free%20trial" target="_blank" rel="noopener" class="btn btn-gold">Start 14-day free trial <svg class="ic"><use href="#i-arrow"/></svg></a>
@@ -589,7 +956,7 @@
       <a href="#pricing">Pricing</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
-      <a href="https://admin.salesarmy.in/legal">Privacy and terms</a>
+      <a href="https://cms.salesarmy.in/legal">Privacy and terms</a>
     </nav>
   </div>
   <div class="wrap footer-base">

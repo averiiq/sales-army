@@ -1,5 +1,16 @@
-# Minimal Supabase CLI config (used for deploying Edge Functions).
-project_id = "ivwvqpeivnltshrxjhjx"
+# Minimal Supabase CLI config (used for Auth URLs & deploying Edge Functions).
+project_id = "icmxbfdqfukssgqyhvkh"
+
+[auth]
+site_url = "https://salesarmy.in"
+additional_redirect_urls = [
+  "io.supabase.salesarmy://login-callback",
+  "https://salesarmy.in/**",
+  "https://www.salesarmy.in/**",
+  "https://cms.salesarmy.in/**",
+  "http://127.0.0.1:3000/**",
+  "http://localhost:3000/**",
+]
 
 [functions.platform]
 # The platform API verifies the user's token itself; the Razorpay webhook and

@@ -1,0 +1,141 @@
+# SalesArmy — Complete Product & Platform Reference
+
+> SalesArmy is an Indian B2B field sales, GST/kaccha billing, Bluetooth thermal printing, and double-entry khata platform designed for FMCG distributors, wholesale agencies, and van-sales teams.
+
+Canonical URL: https://salesarmy.in/  
+Summary File: https://salesarmy.in/llms.txt  
+Legal & Compliance Center: https://cms.salesarmy.in/legal  
+Contact: +91 97169 80633 | hello@salesarmy.in  
+
+---
+
+## 1. Who SalesArmy Is Built For
+
+SalesArmy serves fast-moving consumer goods (FMCG) distributors, wholesale traders, super-stockists, and agency owners in India who operate godowns, delivery vans, beat salesmen, and credit (khata) relationships with kirana and general stores.
+
+It replaces paper order books, disconnected billing software, and manual credit registers with one mobile-first workflow:
+- Field salesmen take orders, print counter bills, and collect dues on Android/iOS phones.
+- Delivery staff handle dispatched van orders without seeing agency accounts or wholesale cost sheets.
+- Accountants and agency owners monitor cash in hand, daily sales, market dues aging, GST invoices, purchases, and expenses in real time.
+
+---
+
+## 2. Daily Beat Workflow (4 Steps)
+
+1. **9:30 am — Plan the beat:** Today's scheduled shops, visits, and reminders appear on the salesman's phone with each shop's beat location and current dues.
+2. **11:15 am — Take the order:** Salesmen search the SKU catalogue, filter by category, view wholesale/retail/MRP rates, and tap quantities without paper order books.
+3. **11:20 am — Print the bill:** Print either a GST tax invoice (pakka) or a non-taxable kaccha estimate immediately on a 58mm or 80mm Bluetooth thermal printer, or share on WhatsApp / A4 PDF.
+4. **6:00 pm — Close the day:** Cash, UPI QR payments, daily expenses, and remaining shop dues reconcile automatically into the khata and owner's home dashboard.
+
+---
+
+## 3. Billing, GST Compliance & Thermal Printing
+
+- **Pakka GST Invoices:** Automatic calculation of intra-state CGST + SGST and inter-state IGST, HSN code support, custom tax slabs, sequential invoice numbering, and amount-in-words formatting.
+- **Kaccha / Estimate Bills:** Non-taxable proforma estimate slips printed on thermal rolls or shared on WhatsApp, recorded into the same shop khata.
+- **Thermal & PDF Output:** Compatible with any 58mm (2-inch) or 80mm (3-inch) ESC/POS Bluetooth thermal printer, plus A4 PDF downloads and 1-tap WhatsApp sharing.
+- **Safe Bill Reversal:** Deleting an erroneous bill automatically restores SKU stock quantities and reverses the shop's khata balance.
+
+---
+
+## 4. Double-Entry Khata Ledger & Collections
+
+- **Zero-Drift Bookkeeping:** Every invoice, payment receipt, and sales return writes balanced entries so inventory, cash in hand, and customer dues remain exact.
+- **Payment Modes:** Cash, dynamic UPI QR with the collection amount pre-filled, and online payment links.
+- **Dues Aging & Statements:** Track overdue balances across 0–30 days, 31–60 days, and 60+ days; generate monthly, quarterly, or financial-year statements; export to Excel or share via WhatsApp.
+
+---
+
+## 5. Inventory, Purchases, Returns & Field Expenses
+
+- **3-Tier Product Pricing:** Maintain Wholesale price, Retail price, and Customer/MRP per SKU.
+- **Counter Sales Returns:** Accept damaged, expired, or excess stock directly at the shop counter; inventory restocks and customer dues drop automatically.
+- **Supplier Purchases:** Record incoming supplier invoices (paid or credit) to increment warehouse stock.
+- **Field Expenses:** Log fuel, food, vehicle repairs, and loading/unloading expenses with one tap, updating cash in hand immediately.
+- **Reports:** Sales by beat and salesman, low-stock and dead-stock alerts, order fulfillment status, and receivable aging.
+
+---
+
+## 6. Offline-First Architecture
+
+SalesArmy works in low-network and zero-network rural or interior retail clusters:
+- Orders, bills, and payment collections save to the device queue first.
+- Entries use unique idempotency keys and sync automatically when network connectivity returns so nothing is duplicated or lost.
+
+---
+
+## 7. Team Roles & Screen Access Matrix
+
+Each staff member joins with an agency code and sees only the screens permitted for their role (with 10 individual permissions toggleable per user):
+
+| Role | Home | Parties | Bill | Orders | Collection |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Owner | Yes | Yes | Yes | Yes | Yes |
+| Salesman | Yes | Yes | No | Yes | No |
+| Accountant | Yes | Yes | Yes | No | Yes |
+| Store manager | Yes | Yes | No | Yes | No |
+| Delivery | Yes | No | No | Yes | No |
+
+---
+
+## 8. Plans, Pricing & Trial Policy (INR, Excl. 18% GST)
+
+Every new agency begins with a **14-day free trial**.
+
+### Startup — ₹399/month (or ₹319/month billed yearly at ₹3,828/year)
+- Best for an owner billing on their own
+- 1 user
+- Up to 50 products and 200 shops
+- GST tax invoices and kaccha estimate bills
+- 58mm thermal printing
+- Cloud sync and backup
+
+### Grow — ₹599/month (or ₹479/month billed yearly at ₹5,748/year)
+- Best for an agency with a small sales team
+- Up to 5 staff
+- Up to 200 products and 1,000 shops
+- Everything in Startup
+- UPI QR with the amount filled in
+- Van stock tracking
+
+### Enterprise — ₹899/month (or ₹719/month billed yearly at ₹8,628/year)
+- Best for distributors running a multi-van fleet
+- Up to 50 staff
+- Unlimited products and up to 10,000 shops
+- Everything in Grow
+- Multiple vans and custom tax slabs
+- Dedicated account manager
+
+### Optional POS Thermal Hardware
+Distributors can bundle a 58mm, 80mm, or rugged van Bluetooth thermal printer during subscription checkout for courier delivery across India.
+
+### After Trial or Plan Expiry
+Nothing is deleted. Expired agencies remain in read-only mode: owners can still sign in, view all historical records and reports, and collect pending dues. Creating new orders, bills, or entries resumes immediately upon renewal.
+
+---
+
+## 9. Frequently Asked Questions (AEO Reference)
+
+**How much does SalesArmy cost?**  
+Plans start at ₹399/month (or ₹319/month billed yearly at ₹3,828/year) for Startup, ₹599/month for Grow, and ₹899/month for Enterprise, excluding 18% GST. Every new agency starts with a 14-day free trial.
+
+**Does SalesArmy work where there is no network?**  
+Yes. Orders, bills, and payments are saved on the phone first and sync automatically when mobile network returns. Each entry is assigned a unique idempotency key so nothing is counted twice.
+
+**Which printers can I use with SalesArmy?**  
+Any 58mm (2-inch) or 80mm (3-inch) Bluetooth thermal printer supporting the standard ESC/POS protocol works with SalesArmy. You can also bundle a compatible thermal printer when subscribing.
+
+**Can I give a bill without GST?**  
+Yes. You can print an informal non-taxable kaccha estimate or a full GST tax invoice (CGST, SGST, or IGST) for any order, and both update the shop's khata ledger automatically.
+
+**Can I collect UPI payments and track customer khata dues?**  
+Yes. SalesArmy generates a UPI QR code with the exact collection amount pre-filled and logs cash, UPI, or online payments directly into the shop's double-entry khata ledger with 0–30, 31–60, and 60+ day aging.
+
+**What happens when my trial or plan ends?**  
+Your data is never deleted. You can still sign in, view all records and reports, and collect pending dues. Creating new orders, bills, and entries unlocks immediately once you renew.
+
+**Can my staff see my accounts?**  
+Only if you grant permission. Each team member receives a role (such as Salesman, Accountant, Store manager, or Delivery) and you can toggle up to 10 individual permissions per person.
+
+**Can I move from my current register or billing software?**  
+Yes. Add your products, retail shops, and opening customer dues to begin billing the same day, or contact the SalesArmy onboarding team at +91 97169 80633 for catalog setup assistance.

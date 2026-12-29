@@ -1,7 +1,7 @@
 // Only these files are ever served to browsers. Everything else in the
 // project directory (data/, api/, tests, configs, .env, scripts) is refused,
 // regardless of how the deployment uploads assets.
-export const PUBLIC_FILES = new Set(['index.html', 'legal.html', 'app.js', 'styles.css', 'favicon.ico']);
+export const PUBLIC_FILES = new Set(['index.html', 'legal.html', 'app.js', 'styles.css', 'favicon.ico', 'robots.txt', 'sitemap.xml']);
 
 export function resolvePublicPath(pathname) {
   let p = decodeURIComponent(pathname || '/');
@@ -12,6 +12,12 @@ export function resolvePublicPath(pathname) {
   if (PUBLIC_FILES.has(p)) return p;
   if (/^vendor\/[A-Za-z0-9._-]+\.js$/.test(p)) return p;
   return null;
+}
+
+export function robotsTagForPath(file) {
+  if (file === 'legal.html') return 'index, follow';
+  if (file === 'robots.txt' || file === 'sitemap.xml') return 'all';
+  return 'noindex, nofollow, noarchive';
 }
 
 export const SECURITY_HEADERS = {

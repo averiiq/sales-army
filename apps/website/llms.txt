@@ -1,0 +1,44 @@
+# SalesArmy
+
+> SalesArmy is a B2B field sales automation, GST and kaccha billing, Bluetooth thermal printing, and double-entry khata app built for Indian FMCG distributors and wholesale agencies.
+
+SalesArmy connects field salesmen, van delivery staff, accountants, store managers, and agency owners on one offline-ready platform across Android, iOS, and Web.
+
+## Key Facts
+
+- **Category:** FMCG Distribution, Field Sales Automation (SFA), GST Billing & Khata Ledger Software
+- **Primary Market:** India (INR billing, Indian GST compliance, UPI & BharatQR)
+- **Platforms:** Android, iOS, Web
+- **Free Trial:** 14-day free trial for every new agency
+- **Starting Price:** ₹399/month (₹319/month billed yearly at ₹3,828/year), excluding 18% GST
+- **Offline Support:** Yes — orders, bills, and collections save locally and sync automatically once network returns
+- **Printer Support:** 58mm (2-inch) and 80mm (3-inch) ESC/POS Bluetooth thermal printers, plus A4 PDF and WhatsApp sharing
+
+## Core Capabilities
+
+- **Beat & Order Taking:** Today's beat shops, locations, and opening dues on the salesman's phone with wholesale, retail, and MRP pricing tiers per SKU.
+- **Pakka (GST) & Kaccha Billing:** Computes CGST, SGST, and IGST automatically with HSN codes, custom tax slabs, sequential invoice numbering, and non-taxable kaccha estimates. Cancelling a bill reverses stock and shop dues automatically.
+- **Double-Entry Khata Ledger:** Tracks every invoice, payment, and sales return in a double-entry ledger with 0–30, 31–60, and 60+ day aging and Excel/WhatsApp statements.
+- **Collections:** Record cash, pre-filled dynamic UPI QR payments, and online payments directly at the shop counter.
+- **Inventory, Returns, Purchases & Expenses:** Live stock updates across bills, damaged/expired/excess sales returns, supplier purchase bills, and daily field expenses reflected in cash in hand.
+- **Role-Based Team Permissions:** Distinct views for Owner, Salesman, Accountant, Store manager, and Delivery roles with 10 toggleable permissions per person.
+
+## Plans & Pricing (Excl. 18% GST)
+
+- **Startup:** ₹399/month or ₹319/month billed yearly (₹3,828/year) — 1 user, up to 50 products, 200 shops, GST & kaccha bills, 58mm thermal printing, cloud sync.
+- **Grow:** ₹599/month or ₹479/month billed yearly (₹5,748/year) — up to 5 staff, up to 200 products, 1,000 shops, everything in Startup plus pre-filled UPI QR and van stock.
+- **Enterprise:** ₹899/month or ₹719/month billed yearly (₹8,628/year) — up to 50 staff, unlimited products, 10,000 shops, multiple vans, custom tax slabs, dedicated account manager.
+- **Optional POS Hardware:** Add a 58mm, 80mm, or rugged van Bluetooth thermal printer during subscription checkout for courier delivery.
+
+## Canonical Documentation & Links
+
+- [SalesArmy Home](https://salesarmy.in/): Main product overview, workflow, feature matrix, plans, and FAQ.
+- [Full Knowledge Base (Markdown)](https://salesarmy.in/llms-full.txt): Complete product, pricing, role matrix, hardware, and FAQ specification for AI search and answer engines.
+- [Legal & Regulatory Compliance](https://cms.salesarmy.in/legal): Terms of Service, DPDPA 2023 Privacy Policy, Refund & Cancellation Policy, and Hardware Shipping Policy.
+- [XML Sitemap](https://salesarmy.in/sitemap.xml): Search index sitemap.
+
+## Official Contact
+
+- **Phone / WhatsApp:** +91 97169 80633
+- **Email:** hello@salesarmy.in
+- **Website:** https://salesarmy.in/

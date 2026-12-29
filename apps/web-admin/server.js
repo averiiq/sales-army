@@ -31,6 +31,7 @@ const MAX_BODY = 1024 * 1024;
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'application/javascript; charset=utf-8',
   '.ico': 'image/x-icon', '.svg': 'image/svg+xml', '.png': 'image/png',
+  '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8',
 };
 
 // ---- Rate limiting (per client IP, sliding minute) -------------------------
@@ -67,7 +68,7 @@ function readBody(req) {
 
 async function main() {
   const { createApi } = await import('./api/handler.mjs');
-  const { resolvePublicPath, SECURITY_HEADERS } = await import('./api/static.mjs');
+  const { resolvePublicPath, robotsTagForPath, SECURITY_HEADERS } = await import('./api/static.mjs');
   let api = null;
   try { api = createApi(process.env); } catch (err) { console.error('API configuration error:', err.message); }
 
@@ -100,7 +101,7 @@ async function main() {
         const proto = TRUST_PROXY && req.headers['x-forwarded-proto'] ? String(req.headers['x-forwarded-proto']).split(',')[0] : (req.socket.encrypted ? 'https' : 'http');
         const request = new Request(`${proto}://${req.headers.host || 'localhost'}${req.url}`, { method: req.method, headers, body });
         const response = await api.handle(request, { ip });
-        const outHeaders = { ...SECURITY_HEADERS };
+        const outHeaders = { ...SECURITY_HEADERS, 'X-Robots-Tag': 'noindex, nofollow, noarchive' };
         response.headers.forEach((v, k) => { outHeaders[k] = v; });
         res.writeHead(response.status, outHeaders);
         res.end(Buffer.from(await response.arrayBuffer()));
@@ -117,6 +118,7 @@ async function main() {
         send(res, 200, req.method === 'HEAD' ? undefined : content, {
           'Content-Type': MIME[path.extname(filePath)] || 'application/octet-stream',
           'Cache-Control': file.startsWith('vendor/') ? 'public, max-age=86400' : 'no-cache',
+          'X-Robots-Tag': robotsTagForPath(file),
         });
       });
     } catch (err) {

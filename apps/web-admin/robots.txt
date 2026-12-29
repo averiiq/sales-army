@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /legal
+Allow: /sitemap.xml
+Disallow: /api/
+
+Sitemap: https://cms.salesarmy.in/sitemap.xml

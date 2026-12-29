@@ -1,5 +1,5 @@
-# Config files are not part of the public website.
+# Config and test files are not part of the public website.
 wrangler.jsonc
-vercel.json
 .assetsignore
 .wrangler
+test

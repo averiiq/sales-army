@@ -1,11 +1,11 @@
 {
-    "name": "sales_army",
-    "short_name": "sales_army",
+    "name": "SalesArmy — Field Sales, GST Billing & Khata",
+    "short_name": "SalesArmy",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "SalesArmy is Designed for Field Sales and Distributions",
+    "background_color": "#0B1736",
+    "theme_color": "#0B1736",
+    "description": "Field sales automation, GST and kaccha billing, Bluetooth thermal printing, and double-entry khata for FMCG distributors.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

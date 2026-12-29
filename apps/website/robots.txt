@@ -1,0 +1,57 @@
+# SalesArmy Website Crawl & AI Retrieval Policy
+# Canonical domain: https://salesarmy.in
+
+User-agent: *
+Allow: /
+Disallow: /cdn-cgi/
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Generative & Answer Engine crawlers
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://salesarmy.in/sitemap.xml
+# AI / LLM documentation: https://salesarmy.in/llms.txt
+# Full AI knowledge base: https://salesarmy.in/llms-full.txt

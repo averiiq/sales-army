@@ -47,17 +47,6 @@ window.fetch = async (input, options = {}) => {
   return response;
 };
 
-// Official Firebase Project Credentials for Real-Time Mobile Interoperability
-const FIREBASE_CONFIG = {
-  apiKey: 'AIzaSyD9d5rJx7-SrhAHc34KQpAZ1wCqG1GNBmQ',
-  authDomain: 'salesarmy-app-flutter.firebaseapp.com',
-  projectId: 'salesarmy-app-flutter',
-  storageBucket: 'salesarmy-app-flutter.firebasestorage.app',
-  messagingSenderId: '299154277094',
-  appId: '1:299154277094:web:e816259e6fea79de43b127',
-  databaseURL: 'https://salesarmy-app-flutter-default-rtdb.asia-southeast1.firebasedatabase.app',
-};
-
 // 1. Initial Seed Data
 const DEFAULT_COUPONS = [];
 

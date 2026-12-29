@@ -59,7 +59,7 @@ class _ProfileAndSettingsScreenState extends State<ProfileAndSettingsScreen> {
   bool _isSavingProfile = false;
 
   bool _isSyncing = false;
-  static const String _officialWebsiteUrl = 'https://salesarmy.io';
+  static const String _officialWebsiteUrl = 'https://salesarmy.in';
 
   @override
   void initState() {
@@ -869,7 +869,7 @@ class _ProfileAndSettingsScreenState extends State<ProfileAndSettingsScreen> {
         Clipboard.setData(const ClipboardData(text: _officialWebsiteUrl));
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
-            content: Text('Website link copied: https://salesarmy.io'),
+            content: Text('Website link copied: https://salesarmy.in'),
             backgroundColor: Color(0xFF059669),
             behavior: SnackBarBehavior.floating,
           ),
@@ -880,7 +880,7 @@ class _ProfileAndSettingsScreenState extends State<ProfileAndSettingsScreen> {
         Clipboard.setData(const ClipboardData(text: _officialWebsiteUrl));
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
-            content: Text('Website link copied: https://salesarmy.io'),
+            content: Text('Website link copied: https://salesarmy.in'),
             backgroundColor: Color(0xFF059669),
             behavior: SnackBarBehavior.floating,
           ),

@@ -11,7 +11,7 @@
 # into terminating errors under 'Stop'. Exit codes are checked explicitly.
 $ErrorActionPreference = 'Continue'
 Set-Location $PSScriptRoot
-$ref = 'ivwvqpeivnltshrxjhjx'
+$ref = 'icmxbfdqfukssgqyhvkh'
 
 Write-Host '1/3 Syncing API code into the function...' -ForegroundColor Cyan
 node apps\web-admin\scripts\sync-edge.mjs

@@ -17,7 +17,7 @@ class SupabaseService {
   // Configurable Project Credentials (can be overridden via environment or app settings)
   static const String defaultSupabaseUrl = String.fromEnvironment(
     'SUPABASE_URL',
-    defaultValue: 'https://ivwvqpeivnltshrxjhjx.supabase.co',
+    defaultValue: 'https://icmxbfdqfukssgqyhvkh.supabase.co',
   );
 
   // Anon key should be provided via --dart-define at build time.
